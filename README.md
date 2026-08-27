@@ -1,25 +1,23 @@
 # 🏆 Certificates
 
-A collection of my academic, technical, and competition achievements.
+A collection of my achievements and certifications.
 
-## 🥉 INNOVERSE — Bronze Medal
+## 🥉 INNOVERSE 2026 — Bronze Medal
 
 **Project:** Artificial Intelligence
 **Award:** Bronze Medal
-**Event:** INNOVERSE
+**Event:** INNOVERSE 2026
 **Category:** Challenge
-**Year:** 2026
 **Issue Date:** August 24, 2026
 **Country:** Iran
 **Verification Code:** `893343`
-**Status:** Valid
+**Status:** ✅ Valid
 
-### 🔗 Verification
-
-The award can be verified through the official INNOVERSE verification page:
+### 🔗 Certificate Verification
 
 [Verify Certificate](https://innoverse.world/verification.html)
 
 ### 📌 Achievement
 
-Received a **Bronze Medal** for participation in an Artificial Intelligence challenge at INNOVERSE 2026.
+Received a **Bronze Medal** for an Artificial Intelligence challenge at INNOVERSE 2026.
+
